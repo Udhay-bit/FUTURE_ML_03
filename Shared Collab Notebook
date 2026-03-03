@@ -1,0 +1,17 @@
+Title: Shared Colab Notebook
+Platform: Google Colaboratory (Colab)
+Access Link: https://colab.research.google.com/drive/1W_gz_0IB4yuTeY9Zswc57A9KBDT1y-to?usp=sharing
+
+Overview
+This file is a Google Colab notebook hosted on Google Drive. It provides an interactive environment for executing Python code directly in the browser. Users can run, modify, and save code without requiring any local installations.
+Access Instructions
+- Click the access link above.
+- Sign in with a valid Google account (required for Colab).
+- The notebook will open in the Colab interface.
+- To execute a code cell, select it and press Shift + Enter.
+- To retain a personal copy, navigate to File → Save a copy in Drive.
+Key Notes
+- No local setup is required; execution is cloud-based.
+- A stable internet connection is necessary for smooth operation.
+- Any external datasets or dependencies required will be referenced within the notebook.
+- Users should ensure they have appropriate permissions if collaborative editing is intended.
